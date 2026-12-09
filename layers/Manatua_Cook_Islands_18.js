@@ -1,0 +1,1 @@
+var json_Manatua_Cook_Islands_18 = {"type":"FeatureCollection","name":"Manatua_Cook_Islands_18","crs":{"type":"name","properties":{"name":"urn:ogc:def:crs:OGC:1.3:CRS84"}},"features":[]}
