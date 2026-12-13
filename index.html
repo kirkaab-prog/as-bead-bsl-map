@@ -41,7 +41,7 @@
         <script src="js/labels.js"></script>
         <script src="js/leaflet.photon.js"></script>
         <script src="js/leaflet-measure.js"></script>
-        <script src="data/NTIAUnservedLocations_3.js"></script>
+        <script src="data/NTIAUnservedLocations_4.js"></script>
         <script>
         var highlightLayer;
         function highlightFeature(e) {
@@ -210,18 +210,28 @@
             maxNativeZoom: 18
         });
         layer_GoogleSatellite_1;
-        map.createPane('pane_GoogleRoads_2');
-        map.getPane('pane_GoogleRoads_2').style.zIndex = 402;
-        var layer_GoogleRoads_2 = L.tileLayer('https://mt1.google.com/vt/lyrs=h&x={x}&y={y}&z={z}', {
-            pane: 'pane_GoogleRoads_2',
+        map.createPane('pane_F4map2D_2');
+        map.getPane('pane_F4map2D_2').style.zIndex = 402;
+        var layer_F4map2D_2 = L.tileLayer('https://tile1.f4map.com/tiles/f4_2d/{z}/{x}/{y}.png', {
+            pane: 'pane_F4map2D_2',
             opacity: 1.0,
             attribution: '',
             minZoom: 1,
             maxZoom: 28,
         });
-        layer_GoogleRoads_2;
-        map.addLayer(layer_GoogleRoads_2);
-        function pop_NTIAUnservedLocations_3(feature, layer) {
+        layer_F4map2D_2;
+        map.createPane('pane_GoogleRoads_3');
+        map.getPane('pane_GoogleRoads_3').style.zIndex = 403;
+        var layer_GoogleRoads_3 = L.tileLayer('https://mt1.google.com/vt/lyrs=h&x={x}&y={y}&z={z}', {
+            pane: 'pane_GoogleRoads_3',
+            opacity: 1.0,
+            attribution: '',
+            minZoom: 1,
+            maxZoom: 28,
+        });
+        layer_GoogleRoads_3;
+        map.addLayer(layer_GoogleRoads_3);
+        function pop_NTIAUnservedLocations_4(feature, layer) {
             layer.on({
                 mouseout: function(e) {
                     for (var i in e.target._eventParents) {
@@ -268,11 +278,11 @@
 			layer.bindPopup(content, { maxHeight: 400 });
         }
 
-        function style_NTIAUnservedLocations_3_0(feature) {
+        function style_NTIAUnservedLocations_4_0(feature) {
             switch(String(feature.properties['q2wHide_location_id'])) {
                 case '1527556067':
                     return {
-                pane: 'pane_NTIAUnservedLocations_3',
+                pane: 'pane_NTIAUnservedLocations_4',
                 radius: 12.0,
                 opacity: 1,
                 color: 'rgba(255,0,0,1.0)',
@@ -288,7 +298,7 @@
                     break;
                 case '1527556078':
                     return {
-                pane: 'pane_NTIAUnservedLocations_3',
+                pane: 'pane_NTIAUnservedLocations_4',
                 radius: 12.0,
                 opacity: 1,
                 color: 'rgba(255,0,0,1.0)',
@@ -304,7 +314,7 @@
                     break;
                 case '1527556083':
                     return {
-                pane: 'pane_NTIAUnservedLocations_3',
+                pane: 'pane_NTIAUnservedLocations_4',
                 radius: 12.0,
                 opacity: 1,
                 color: 'rgba(255,0,0,1.0)',
@@ -320,7 +330,7 @@
                     break;
                 case '1527556086':
                     return {
-                pane: 'pane_NTIAUnservedLocations_3',
+                pane: 'pane_NTIAUnservedLocations_4',
                 radius: 12.0,
                 opacity: 1,
                 color: 'rgba(255,0,0,1.0)',
@@ -336,7 +346,7 @@
                     break;
                 case '1527556091':
                     return {
-                pane: 'pane_NTIAUnservedLocations_3',
+                pane: 'pane_NTIAUnservedLocations_4',
                 radius: 12.0,
                 opacity: 1,
                 color: 'rgba(255,0,0,1.0)',
@@ -352,7 +362,7 @@
                     break;
                 case '1527556097':
                     return {
-                pane: 'pane_NTIAUnservedLocations_3',
+                pane: 'pane_NTIAUnservedLocations_4',
                 radius: 12.0,
                 opacity: 1,
                 color: 'rgba(255,0,0,1.0)',
@@ -368,7 +378,7 @@
                     break;
                 case '1527556109':
                     return {
-                pane: 'pane_NTIAUnservedLocations_3',
+                pane: 'pane_NTIAUnservedLocations_4',
                 radius: 12.0,
                 opacity: 1,
                 color: 'rgba(255,0,0,1.0)',
@@ -384,7 +394,7 @@
                     break;
                 case '1527774445':
                     return {
-                pane: 'pane_NTIAUnservedLocations_3',
+                pane: 'pane_NTIAUnservedLocations_4',
                 radius: 12.0,
                 opacity: 1,
                 color: 'rgba(255,0,0,1.0)',
@@ -400,7 +410,7 @@
                     break;
                 case '1527960748':
                     return {
-                pane: 'pane_NTIAUnservedLocations_3',
+                pane: 'pane_NTIAUnservedLocations_4',
                 radius: 12.0,
                 opacity: 1,
                 color: 'rgba(255,0,0,1.0)',
@@ -416,7 +426,7 @@
                     break;
                 case '1527960749':
                     return {
-                pane: 'pane_NTIAUnservedLocations_3',
+                pane: 'pane_NTIAUnservedLocations_4',
                 radius: 12.0,
                 opacity: 1,
                 color: 'rgba(255,0,0,1.0)',
@@ -432,7 +442,7 @@
                     break;
                 case '1527960750':
                     return {
-                pane: 'pane_NTIAUnservedLocations_3',
+                pane: 'pane_NTIAUnservedLocations_4',
                 radius: 12.0,
                 opacity: 1,
                 color: 'rgba(255,0,0,1.0)',
@@ -448,7 +458,7 @@
                     break;
                 case '1527960751':
                     return {
-                pane: 'pane_NTIAUnservedLocations_3',
+                pane: 'pane_NTIAUnservedLocations_4',
                 radius: 12.0,
                 opacity: 1,
                 color: 'rgba(255,0,0,1.0)',
@@ -464,7 +474,7 @@
                     break;
                 case '1527960752':
                     return {
-                pane: 'pane_NTIAUnservedLocations_3',
+                pane: 'pane_NTIAUnservedLocations_4',
                 radius: 12.0,
                 opacity: 1,
                 color: 'rgba(255,0,0,1.0)',
@@ -480,7 +490,7 @@
                     break;
                 case '1527960753':
                     return {
-                pane: 'pane_NTIAUnservedLocations_3',
+                pane: 'pane_NTIAUnservedLocations_4',
                 radius: 12.0,
                 opacity: 1,
                 color: 'rgba(255,0,0,1.0)',
@@ -496,7 +506,7 @@
                     break;
                 case '1527960754':
                     return {
-                pane: 'pane_NTIAUnservedLocations_3',
+                pane: 'pane_NTIAUnservedLocations_4',
                 radius: 12.0,
                 opacity: 1,
                 color: 'rgba(255,0,0,1.0)',
@@ -512,7 +522,7 @@
                     break;
                 case '1527960755':
                     return {
-                pane: 'pane_NTIAUnservedLocations_3',
+                pane: 'pane_NTIAUnservedLocations_4',
                 radius: 12.0,
                 opacity: 1,
                 color: 'rgba(255,0,0,1.0)',
@@ -528,7 +538,7 @@
                     break;
                 case '1527960756':
                     return {
-                pane: 'pane_NTIAUnservedLocations_3',
+                pane: 'pane_NTIAUnservedLocations_4',
                 radius: 12.0,
                 opacity: 1,
                 color: 'rgba(255,0,0,1.0)',
@@ -544,7 +554,7 @@
                     break;
                 case '1527960757':
                     return {
-                pane: 'pane_NTIAUnservedLocations_3',
+                pane: 'pane_NTIAUnservedLocations_4',
                 radius: 12.0,
                 opacity: 1,
                 color: 'rgba(255,0,0,1.0)',
@@ -560,7 +570,7 @@
                     break;
                 case '1566289849':
                     return {
-                pane: 'pane_NTIAUnservedLocations_3',
+                pane: 'pane_NTIAUnservedLocations_4',
                 radius: 12.0,
                 opacity: 1,
                 color: 'rgba(255,0,0,1.0)',
@@ -576,7 +586,7 @@
                     break;
                 case '1566289850':
                     return {
-                pane: 'pane_NTIAUnservedLocations_3',
+                pane: 'pane_NTIAUnservedLocations_4',
                 radius: 12.0,
                 opacity: 1,
                 color: 'rgba(255,0,0,1.0)',
@@ -592,11 +602,11 @@
                     break;
             }
         }
-        function style_NTIAUnservedLocations_3_1(feature) {
+        function style_NTIAUnservedLocations_4_1(feature) {
             switch(String(feature.properties['q2wHide_location_id'])) {
                 case '1527556067':
                     return {
-                pane: 'pane_NTIAUnservedLocations_3',
+                pane: 'pane_NTIAUnservedLocations_4',
                 radius: 2.6249999999999996,
                 opacity: 1,
                 color: 'rgba(255,0,0,1.0)',
@@ -612,7 +622,7 @@
                     break;
                 case '1527556078':
                     return {
-                pane: 'pane_NTIAUnservedLocations_3',
+                pane: 'pane_NTIAUnservedLocations_4',
                 radius: 2.6249999999999996,
                 opacity: 1,
                 color: 'rgba(255,0,0,1.0)',
@@ -628,7 +638,7 @@
                     break;
                 case '1527556083':
                     return {
-                pane: 'pane_NTIAUnservedLocations_3',
+                pane: 'pane_NTIAUnservedLocations_4',
                 radius: 2.6249999999999996,
                 opacity: 1,
                 color: 'rgba(255,0,0,1.0)',
@@ -644,7 +654,7 @@
                     break;
                 case '1527556086':
                     return {
-                pane: 'pane_NTIAUnservedLocations_3',
+                pane: 'pane_NTIAUnservedLocations_4',
                 radius: 2.6249999999999996,
                 opacity: 1,
                 color: 'rgba(255,0,0,1.0)',
@@ -660,7 +670,7 @@
                     break;
                 case '1527556091':
                     return {
-                pane: 'pane_NTIAUnservedLocations_3',
+                pane: 'pane_NTIAUnservedLocations_4',
                 radius: 2.6249999999999996,
                 opacity: 1,
                 color: 'rgba(255,0,0,1.0)',
@@ -676,7 +686,7 @@
                     break;
                 case '1527556097':
                     return {
-                pane: 'pane_NTIAUnservedLocations_3',
+                pane: 'pane_NTIAUnservedLocations_4',
                 radius: 2.6249999999999996,
                 opacity: 1,
                 color: 'rgba(255,0,0,1.0)',
@@ -692,7 +702,7 @@
                     break;
                 case '1527556109':
                     return {
-                pane: 'pane_NTIAUnservedLocations_3',
+                pane: 'pane_NTIAUnservedLocations_4',
                 radius: 2.6249999999999996,
                 opacity: 1,
                 color: 'rgba(255,0,0,1.0)',
@@ -708,7 +718,7 @@
                     break;
                 case '1527774445':
                     return {
-                pane: 'pane_NTIAUnservedLocations_3',
+                pane: 'pane_NTIAUnservedLocations_4',
                 radius: 2.6249999999999996,
                 opacity: 1,
                 color: 'rgba(255,0,0,1.0)',
@@ -724,7 +734,7 @@
                     break;
                 case '1527960748':
                     return {
-                pane: 'pane_NTIAUnservedLocations_3',
+                pane: 'pane_NTIAUnservedLocations_4',
                 radius: 2.6249999999999996,
                 opacity: 1,
                 color: 'rgba(255,0,0,1.0)',
@@ -740,7 +750,7 @@
                     break;
                 case '1527960749':
                     return {
-                pane: 'pane_NTIAUnservedLocations_3',
+                pane: 'pane_NTIAUnservedLocations_4',
                 radius: 2.6249999999999996,
                 opacity: 1,
                 color: 'rgba(255,0,0,1.0)',
@@ -756,7 +766,7 @@
                     break;
                 case '1527960750':
                     return {
-                pane: 'pane_NTIAUnservedLocations_3',
+                pane: 'pane_NTIAUnservedLocations_4',
                 radius: 2.6249999999999996,
                 opacity: 1,
                 color: 'rgba(255,0,0,1.0)',
@@ -772,7 +782,7 @@
                     break;
                 case '1527960751':
                     return {
-                pane: 'pane_NTIAUnservedLocations_3',
+                pane: 'pane_NTIAUnservedLocations_4',
                 radius: 2.6249999999999996,
                 opacity: 1,
                 color: 'rgba(255,0,0,1.0)',
@@ -788,7 +798,7 @@
                     break;
                 case '1527960752':
                     return {
-                pane: 'pane_NTIAUnservedLocations_3',
+                pane: 'pane_NTIAUnservedLocations_4',
                 radius: 2.6249999999999996,
                 opacity: 1,
                 color: 'rgba(255,0,0,1.0)',
@@ -804,7 +814,7 @@
                     break;
                 case '1527960753':
                     return {
-                pane: 'pane_NTIAUnservedLocations_3',
+                pane: 'pane_NTIAUnservedLocations_4',
                 radius: 2.6249999999999996,
                 opacity: 1,
                 color: 'rgba(255,0,0,1.0)',
@@ -820,7 +830,7 @@
                     break;
                 case '1527960754':
                     return {
-                pane: 'pane_NTIAUnservedLocations_3',
+                pane: 'pane_NTIAUnservedLocations_4',
                 radius: 2.6249999999999996,
                 opacity: 1,
                 color: 'rgba(255,0,0,1.0)',
@@ -836,7 +846,7 @@
                     break;
                 case '1527960755':
                     return {
-                pane: 'pane_NTIAUnservedLocations_3',
+                pane: 'pane_NTIAUnservedLocations_4',
                 radius: 2.6249999999999996,
                 opacity: 1,
                 color: 'rgba(255,0,0,1.0)',
@@ -852,7 +862,7 @@
                     break;
                 case '1527960756':
                     return {
-                pane: 'pane_NTIAUnservedLocations_3',
+                pane: 'pane_NTIAUnservedLocations_4',
                 radius: 2.6249999999999996,
                 opacity: 1,
                 color: 'rgba(255,0,0,1.0)',
@@ -868,7 +878,7 @@
                     break;
                 case '1527960757':
                     return {
-                pane: 'pane_NTIAUnservedLocations_3',
+                pane: 'pane_NTIAUnservedLocations_4',
                 radius: 2.6249999999999996,
                 opacity: 1,
                 color: 'rgba(255,0,0,1.0)',
@@ -884,7 +894,7 @@
                     break;
                 case '1566289849':
                     return {
-                pane: 'pane_NTIAUnservedLocations_3',
+                pane: 'pane_NTIAUnservedLocations_4',
                 radius: 2.6249999999999996,
                 opacity: 1,
                 color: 'rgba(255,0,0,1.0)',
@@ -900,7 +910,7 @@
                     break;
                 case '1566289850':
                     return {
-                pane: 'pane_NTIAUnservedLocations_3',
+                pane: 'pane_NTIAUnservedLocations_4',
                 radius: 2.6249999999999996,
                 opacity: 1,
                 color: 'rgba(255,0,0,1.0)',
@@ -916,35 +926,36 @@
                     break;
             }
         }
-        map.createPane('pane_NTIAUnservedLocations_3');
-        map.getPane('pane_NTIAUnservedLocations_3').style.zIndex = 403;
-        map.getPane('pane_NTIAUnservedLocations_3').style['mix-blend-mode'] = 'normal';
-        var layer_NTIAUnservedLocations_3 = new L.geoJson.multiStyle(json_NTIAUnservedLocations_3, {
+        map.createPane('pane_NTIAUnservedLocations_4');
+        map.getPane('pane_NTIAUnservedLocations_4').style.zIndex = 404;
+        map.getPane('pane_NTIAUnservedLocations_4').style['mix-blend-mode'] = 'normal';
+        var layer_NTIAUnservedLocations_4 = new L.geoJson.multiStyle(json_NTIAUnservedLocations_4, {
             attribution: '',
             interactive: true,
-            dataVar: 'json_NTIAUnservedLocations_3',
-            layerName: 'layer_NTIAUnservedLocations_3',
-            pane: 'pane_NTIAUnservedLocations_3',
-            onEachFeature: pop_NTIAUnservedLocations_3,
+            dataVar: 'json_NTIAUnservedLocations_4',
+            layerName: 'layer_NTIAUnservedLocations_4',
+            pane: 'pane_NTIAUnservedLocations_4',
+            onEachFeature: pop_NTIAUnservedLocations_4,
             pointToLayers: [function (feature, latlng) {
                 var context = {
                     feature: feature,
                     variables: {}
                 };
-                return L.circleMarker(latlng, style_NTIAUnservedLocations_3_0(feature));
+                return L.circleMarker(latlng, style_NTIAUnservedLocations_4_0(feature));
             },function (feature, latlng) {
                 var context = {
                     feature: feature,
                     variables: {}
                 };
-                return L.circleMarker(latlng, style_NTIAUnservedLocations_3_1(feature));
+                return L.circleMarker(latlng, style_NTIAUnservedLocations_4_1(feature));
             },
         ]});
-        bounds_group.addLayer(layer_NTIAUnservedLocations_3);
-        map.addLayer(layer_NTIAUnservedLocations_3);
+        bounds_group.addLayer(layer_NTIAUnservedLocations_4);
+        map.addLayer(layer_NTIAUnservedLocations_4);
         var overlaysTree = [
-            {label: 'NTIA Unserved Locations<br /><table><tr><td style="text-align: center;"><img src="legend/NTIAUnservedLocations_3_15275560670.png" /></td><td>1527556067</td></tr><tr><td style="text-align: center;"><img src="legend/NTIAUnservedLocations_3_15275560781.png" /></td><td>1527556078</td></tr><tr><td style="text-align: center;"><img src="legend/NTIAUnservedLocations_3_15275560832.png" /></td><td>1527556083</td></tr><tr><td style="text-align: center;"><img src="legend/NTIAUnservedLocations_3_15275560863.png" /></td><td>1527556086</td></tr><tr><td style="text-align: center;"><img src="legend/NTIAUnservedLocations_3_15275560914.png" /></td><td>1527556091</td></tr><tr><td style="text-align: center;"><img src="legend/NTIAUnservedLocations_3_15275560975.png" /></td><td>1527556097</td></tr><tr><td style="text-align: center;"><img src="legend/NTIAUnservedLocations_3_15275561096.png" /></td><td>1527556109</td></tr><tr><td style="text-align: center;"><img src="legend/NTIAUnservedLocations_3_15277744457.png" /></td><td>1527774445</td></tr><tr><td style="text-align: center;"><img src="legend/NTIAUnservedLocations_3_15279607488.png" /></td><td>1527960748</td></tr><tr><td style="text-align: center;"><img src="legend/NTIAUnservedLocations_3_15279607499.png" /></td><td>1527960749</td></tr><tr><td style="text-align: center;"><img src="legend/NTIAUnservedLocations_3_152796075010.png" /></td><td>1527960750</td></tr><tr><td style="text-align: center;"><img src="legend/NTIAUnservedLocations_3_152796075111.png" /></td><td>1527960751</td></tr><tr><td style="text-align: center;"><img src="legend/NTIAUnservedLocations_3_152796075212.png" /></td><td>1527960752</td></tr><tr><td style="text-align: center;"><img src="legend/NTIAUnservedLocations_3_152796075313.png" /></td><td>1527960753</td></tr><tr><td style="text-align: center;"><img src="legend/NTIAUnservedLocations_3_152796075414.png" /></td><td>1527960754</td></tr><tr><td style="text-align: center;"><img src="legend/NTIAUnservedLocations_3_152796075515.png" /></td><td>1527960755</td></tr><tr><td style="text-align: center;"><img src="legend/NTIAUnservedLocations_3_152796075616.png" /></td><td>1527960756</td></tr><tr><td style="text-align: center;"><img src="legend/NTIAUnservedLocations_3_152796075717.png" /></td><td>1527960757</td></tr><tr><td style="text-align: center;"><img src="legend/NTIAUnservedLocations_3_156628984918.png" /></td><td>1566289849</td></tr><tr><td style="text-align: center;"><img src="legend/NTIAUnservedLocations_3_156628985019.png" /></td><td>1566289850</td></tr></table>', layer: layer_NTIAUnservedLocations_3},
-            {label: "Google Roads", layer: layer_GoogleRoads_2},
+            {label: 'NTIA Unserved Locations<br /><table><tr><td style="text-align: center;"><img src="legend/NTIAUnservedLocations_4_15275560670.png" /></td><td>1527556067</td></tr><tr><td style="text-align: center;"><img src="legend/NTIAUnservedLocations_4_15275560781.png" /></td><td>1527556078</td></tr><tr><td style="text-align: center;"><img src="legend/NTIAUnservedLocations_4_15275560832.png" /></td><td>1527556083</td></tr><tr><td style="text-align: center;"><img src="legend/NTIAUnservedLocations_4_15275560863.png" /></td><td>1527556086</td></tr><tr><td style="text-align: center;"><img src="legend/NTIAUnservedLocations_4_15275560914.png" /></td><td>1527556091</td></tr><tr><td style="text-align: center;"><img src="legend/NTIAUnservedLocations_4_15275560975.png" /></td><td>1527556097</td></tr><tr><td style="text-align: center;"><img src="legend/NTIAUnservedLocations_4_15275561096.png" /></td><td>1527556109</td></tr><tr><td style="text-align: center;"><img src="legend/NTIAUnservedLocations_4_15277744457.png" /></td><td>1527774445</td></tr><tr><td style="text-align: center;"><img src="legend/NTIAUnservedLocations_4_15279607488.png" /></td><td>1527960748</td></tr><tr><td style="text-align: center;"><img src="legend/NTIAUnservedLocations_4_15279607499.png" /></td><td>1527960749</td></tr><tr><td style="text-align: center;"><img src="legend/NTIAUnservedLocations_4_152796075010.png" /></td><td>1527960750</td></tr><tr><td style="text-align: center;"><img src="legend/NTIAUnservedLocations_4_152796075111.png" /></td><td>1527960751</td></tr><tr><td style="text-align: center;"><img src="legend/NTIAUnservedLocations_4_152796075212.png" /></td><td>1527960752</td></tr><tr><td style="text-align: center;"><img src="legend/NTIAUnservedLocations_4_152796075313.png" /></td><td>1527960753</td></tr><tr><td style="text-align: center;"><img src="legend/NTIAUnservedLocations_4_152796075414.png" /></td><td>1527960754</td></tr><tr><td style="text-align: center;"><img src="legend/NTIAUnservedLocations_4_152796075515.png" /></td><td>1527960755</td></tr><tr><td style="text-align: center;"><img src="legend/NTIAUnservedLocations_4_152796075616.png" /></td><td>1527960756</td></tr><tr><td style="text-align: center;"><img src="legend/NTIAUnservedLocations_4_152796075717.png" /></td><td>1527960757</td></tr><tr><td style="text-align: center;"><img src="legend/NTIAUnservedLocations_4_156628984918.png" /></td><td>1566289849</td></tr><tr><td style="text-align: center;"><img src="legend/NTIAUnservedLocations_4_156628985019.png" /></td><td>1566289850</td></tr></table>', layer: layer_NTIAUnservedLocations_4},
+            {label: "Google Roads", layer: layer_GoogleRoads_3},
+            {label: "F4map 2D", layer: layer_F4map2D_2, radioGroup: 'bm' },
             {label: "Google Satellite", layer: layer_GoogleSatellite_1, radioGroup: 'bm' },
             {label: "Open Street Map", layer: layer_OpenStreetMap_0, radioGroup: 'bm' },]
         var lay = L.control.layers.tree(null, overlaysTree,{
@@ -1008,15 +1019,15 @@
             }  
         });       
         setBounds();
-        resetLabels([layer_NTIAUnservedLocations_3]);
+        resetLabels([layer_NTIAUnservedLocations_4]);
         map.on("zoomend", function(){
-            resetLabels([layer_NTIAUnservedLocations_3]);
+            resetLabels([layer_NTIAUnservedLocations_4]);
         });
         map.on("layeradd", function(){
-            resetLabels([layer_NTIAUnservedLocations_3]);
+            resetLabels([layer_NTIAUnservedLocations_4]);
         });
         map.on("layerremove", function(){
-            resetLabels([layer_NTIAUnservedLocations_3]);
+            resetLabels([layer_NTIAUnservedLocations_4]);
         });
         </script>        
         <script src="./custom_code/custom.js"></script>
