@@ -43,7 +43,8 @@
         .leaflet-popup-content th {
             text-align: left;
             vertical-align: top;
-            min-width: 75px;
+            white-space: nowrap;
+            padding-right: 10px;
         }
         .leaflet-popup-content td {
             min-width: 75px;
